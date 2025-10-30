@@ -1,0 +1,98 @@
+.nav-flex-container{
+    background-image: linear-gradient(270deg,orange,white);
+    display: flex;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    flex-direction: row-reverse;
+}
+.nav-button{
+    padding: 5px;
+    margin: 10px;
+    border: none;
+    background:none;
+}
+.toggle-button{
+    width: 20px;
+    height: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url("./icons/light\ mode.png")
+}
+.change{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url("./icons/dark\ mode.png")
+}
+.nav-change{
+    background-image: linear-gradient(90deg,purple,grey);
+    color:white
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-top: 5%;
+    margin-left: 20%;
+    margin-right: 20%;
+    height: 90vh;
+}
+#about-text{
+    display: flex;
+    font-size: x-large;
+}
+.projects{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.project-group{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 60%;
+    height: 20%;
+}
+.project-images{
+    border-radius: 10%;
+    width: 60%;
+    height: 40%;
+}
+#tictactoe-img{
+    width: 50%;
+}
+.project-title{
+    font-size: 1.3rem;
+    font-family: "Sansita", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.contact-form{
+    display: flex;
+    padding: 20%;
+    flex-direction: column;
+    gap: 2px;
+    background-image: url("./images/form-backdrop-1.jpg");
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Sansita", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    border-radius: 10px ;
+    width: 200%;
+}
+.contact{
+    display: flex;
+    padding: 5vi;
+    padding-left: 2vi;
+    gap: 7vi;
+}

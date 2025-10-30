@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-flex-container" id="navbar">
+            <div class="toggle-button nav-button" id="toggle-icon"></div>
+            <a href="#contact-loc"><button class="nav-button">Contact Me</button></a>
+            <a href="#project-text"><button class="nav-button">Projects</button></a>
+            <a href="#about-loc"><button class="nav-button">About Me</button></a>
+        </div>
+    </nav>
+    
+    <div class="about" id="about-loc">
+        
+            <p id="about-text">Hey there 👋 ,I am Shashank R P, persuing my bachelors in Electronics and Communication Engineering and an enthusiastic Full Stack Developer looking for opportunities to enhance my skills.
+            Based in Mysuru, India @ VTU Technological University</p>
+    </div>
+    <div class="projects" id="project-text">
+        <div class="project-group">
+            <text class="project-title">Spotify Clone</text>
+            <img class="project-images" src="./images/spotify clone.jpg">
+            <p class="project-about">This is my replication of the music app like spotify which was done using HTML,CSS and Javascript .</p>
+            <a href="https://itzsrp-20.github.io/spotify_clone/"><button>Visit Site</button></a>
+        </div>
+        <div class="project-group">
+            <text class="project-title">Blog Page</text>
+            <img class="project-images" src="./images/personal_blog.jpg">
+            <p class="project-about">This is personal blog website using API get fetch data and can also be manipulated on the websites.This uses the expressJs and NodeJs to perform the backend section of the webpage.</p>
+            <a href="https://github.com/Itzsrp-20/blog-page"><button>Visit Code</button></a>
+        </div>
+        <div class="project-group">
+            <text class="project-title">Tic Tac Toe</text>
+            <img class="project-images" src="./images/Screenshot 2025-10-30 133333.png">
+            <p class="project-about">A classical game of tic-tac-toe , done from scratch with the use of JavaScipt being used to train the computer to play against users. Users can be play in both single mode being user vs computer or player vs player.</p>
+            <a href="https://itzsrp-20.github.io/tic-tac-toe/"><button>Visit Site</button></a>
+        </div>
+        <div class="contact">
+            <div class="contact-form" id="contact-loc">
+                    <form action="https://formspree.io/f/meogndbp" method="POST" class="contact-form-container">
+                        <input class="form-box" type="text" id="name-contact" name="name" placeholder="Name" autocomplete="off"><br>
+                        <input class="form-box" type="email" id="email-contact" name="email" placeholder="Email" autocomplete="off"><br>
+                        <textarea class="form-box" id="message" name="message-contact" rows="5" placeholder="Message" required></textarea><br><br>
+                        <button class="form-button" id='send' type="submit">Send</button>
+                    </form>
+            </div>  
+        </div>  
+    </div>
+</body>
+<script src="./script.js" charset="UTF-8"></script>
+</html>
